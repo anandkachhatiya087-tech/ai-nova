@@ -1,0 +1,22 @@
+{
+  "name": "AI NOVA Ultra Pro Max v6.0 \u2014 5G Jarvis Assistant",
+  "short_name": "NOVA ULTRA",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "icons": [
+    {
+      "src": "./logo.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ],
+  "description": "AI NOVA Ultra Pro Max on 5G Net: Personal Jarvis-style AI friend with voice, memory, and connected apps."
+}
